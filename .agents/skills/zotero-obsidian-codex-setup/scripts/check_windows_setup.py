@@ -37,14 +37,16 @@ def find_first_existing(paths: list[Path]) -> Path | None:
 def detect_obsidian() -> Path | None:
     local = Path.home() / "AppData/Local/Obsidian/Obsidian.exe"
     roaming = Path.home() / "AppData/Local/Programs/Obsidian/Obsidian.exe"
-    return find_first_existing([local, roaming])
+    program_files_d = Path("D:/Program Files/Obsidian/Obsidian.exe")
+    return find_first_existing([local, roaming, program_files_d])
 
 
 def detect_zotero() -> Path | None:
     local = Path.home() / "AppData/Local/Zotero/Zotero.exe"
     program_files = Path("C:/Program Files/Zotero/Zotero.exe")
     program_files_x86 = Path("C:/Program Files (x86)/Zotero/Zotero.exe")
-    return find_first_existing([local, program_files, program_files_x86])
+    program_files_d = Path("D:/Program Files/Zotero/zotero.exe")
+    return find_first_existing([local, program_files, program_files_x86, program_files_d])
 
 
 def detect_better_bibtex() -> Path | None:
@@ -78,7 +80,7 @@ def build_results(root: Path) -> list[CheckResult]:
     expected_paths = [
         root / ".obsidian",
         root / "Research vault",
-        root / "Research vault" / "_templates" / "论文笔记模版.md",
+        root / "Research vault" / "_templates" / "璁烘枃绗旇妯＄増.md",
         root / "Research vault" / "literature" / "pdf",
         root / "Research vault" / "literature" / "notes",
         root / "Research vault" / "references.bib",
