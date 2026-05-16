@@ -1,0 +1,32 @@
+# OS and editor noise
+Thumbs.db
+.DS_Store
+
+# Obsidian local state and non-versioned plugin payloads
+.obsidian/workspace.json
+.obsidian/plugins/**
+!.obsidian/plugins/README.md
+!.obsidian/plugins/obsidian-zotero-desktop-connector/
+!.obsidian/plugins/obsidian-zotero-desktop-connector/data.json
+
+# Private literature assets kept only in local clones
+Research vault/literature/pdf/**
+!Research vault/literature/pdf/.gitkeep
+Research vault/literature/notes/**
+!Research vault/literature/notes/.gitkeep
+Research vault/inbox/**
+!Research vault/inbox/.gitkeep
+Research vault/projects/**
+!Research vault/projects/.gitkeep
+Research vault/plugins/**
+!Research vault/plugins/.gitkeep
+Research vault/references.bib/**
+!Research vault/references.bib/library.bib
+
+# Local Codex caches and test artifacts
+Research vault/.cache/
+Research vault/.codex/
+Research vault/.codex*/
+Research vault/.codex-write-test.txt
+**/__pycache__/
+*.pyc

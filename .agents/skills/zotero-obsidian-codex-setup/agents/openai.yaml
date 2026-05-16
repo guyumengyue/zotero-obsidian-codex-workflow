@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Obsidian Codex Setup"
+  short_description: "Set up this cloned Windows research workflow"
+  default_prompt: "Set up this cloned repository on my Windows machine so Obsidian, Zotero Integration, and Codex follow the documented workflow."

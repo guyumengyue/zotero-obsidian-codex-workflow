@@ -1,0 +1,20 @@
+{
+  "database": "Zotero",
+  "noteImportFolder": "Research vault/literature/notes",
+  "pdfExportImageDPI": 120,
+  "pdfExportImageFormat": "jpg",
+  "pdfExportImageQuality": 90,
+  "citeFormats": [],
+  "exportFormats": [
+    {
+      "name": "论文笔记",
+      "outputPathTemplate": "Research vault/literature/notes/{{publicationTitle}}-{% if shortTitle %}{{shortTitle}}{% else %}{{title}}{% endif %}.md",
+      "imageOutputPathTemplate": "{{citekey}}/",
+      "imageBaseNameTemplate": "image",
+      "templatePath": "Research vault/_templates/论文笔记模版.md"
+    }
+  ],
+  "citeSuggestTemplate": "[[{{citekey}}]]",
+  "openNoteAfterImport": false,
+  "whichNotesToOpenAfterImport": "first-imported-note"
+}
