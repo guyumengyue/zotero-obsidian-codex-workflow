@@ -75,6 +75,7 @@ What they do:
 
 - `check_windows_setup.py` checks whether Obsidian, Zotero, Better BibTeX, the vault plugin list, and the expected repo structure are ready.
 - `apply_windows_setup.py` creates the default folders, creates `Research vault/references.bib/library.bib` if needed, and writes `.obsidian/plugins/obsidian-zotero-desktop-connector/data.json`.
+- `apply_windows_setup.py` accepts `--bib-name` if you want a different `references.bib/` filename, for example `my-library.bib`.
 
 If you only want to preview changes:
 
